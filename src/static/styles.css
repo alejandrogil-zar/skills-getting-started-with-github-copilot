@@ -70,6 +70,35 @@ section h3 {
   color: #0066cc;
 }
 
+/* styling for participant lists inside activity cards */
+.activity-card ul {
+  margin-top: 5px;
+  padding-left: 0;          /* hide default bullet padding */
+  list-style: none;         /* remove bullets */
+}
+.activity-card ul li {
+  margin-bottom: 4px;
+  font-size: 0.95em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.activity-card .info {
+  font-style: italic;
+  color: #555;
+}
+
+/* delete icon styling */
+.delete-participant {
+  color: #c62828;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 8px;
+}
+.delete-participant:hover {
+  color: #b71c1c;
+}
+
 .activity-card p {
   margin-bottom: 8px;
 }
